@@ -1,16 +1,31 @@
-## Hi there 👋
+# Lpy-jy Node.js Starter
 
-<!--
-**Lpy-jy/lpy-jy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A minimal Node.js 22 LTS project prepared for Codex Cloud.
 
-Here are some ideas to get you started:
+## Requirements
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Node.js 22 LTS
+- npm 10 or newer (bundled with Node.js 22)
+
+## Getting started
+
+```bash
+npm ci
+npm test
+npm start
+```
+
+The server listens on `PORT` (default: `3000`) and returns a JSON health response.
+
+## Codex Cloud setup
+
+Select this GitHub repository and pin Node.js to 22 in the Cloud environment. Use this install script:
+
+```bash
+node --version
+npm --version
+npm ci
+npm test
+```
+
+No external services or secrets are required for the starter project.
